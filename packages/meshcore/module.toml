@@ -1,0 +1,14 @@
+schema_version = 2
+type = "app"
+id = "meshcore"
+name = "MeshCore"
+version = "1.1.0"
+description = "MeshCore command, local packet radio worker, and BLE companion worker."
+target = "esp32s3"
+native_abi = 1
+lifecycle_abi = 1
+minimum_host_api_size = 24
+required_capabilities = ["psram"]
+artifact = "meshcore.app.elf"
+dependencies = [{ id = "messaging-meshcore", version = "1.1.0" }]
+bundle_members = [{ id = "meshcore-worker", version = "1.1.0" }, { id = "meshcore-ble-worker", version = "1.1.0" }]

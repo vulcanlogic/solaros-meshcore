@@ -1,0 +1,13 @@
+schema_version = 2
+type = "library"
+id = "messaging-meshcore"
+name = "MeshCore messaging provider"
+version = "1.1.0"
+description = "MeshCore radio and BLE transports for Contacts and Messages."
+target = "esp32s3"
+native_abi = 1
+lifecycle_abi = 1
+minimum_host_api_size = 24
+required_capabilities = ["psram"]
+artifact = "messaging-meshcore.library.elf"
+required_services = [{ name = "meshcore.host", abi = 1, minimum_struct_size = 12 }]

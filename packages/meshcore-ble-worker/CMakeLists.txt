@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(solaros_meshcore_ble_worker NONE)
+set(MESHCORE_TARGET typed_elf)
+set(MESHCORE_TYPE job)
+set(MESHCORE_ID meshcore-ble-worker)
+set(MESHCORE_SOURCE worker.c)
+include(../../cmake/MeshCoreEntry.cmake)

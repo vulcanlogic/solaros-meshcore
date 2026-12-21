@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(solaros_meshcore_command NONE)
+set(MESHCORE_TARGET elf)
+set(MESHCORE_TYPE app)
+set(MESHCORE_ID meshcore)
+set(MESHCORE_SOURCE command.c)
+include(../../cmake/MeshCoreEntry.cmake)

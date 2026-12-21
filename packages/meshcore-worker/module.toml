@@ -1,0 +1,13 @@
+schema_version = 2
+type = "job"
+id = "meshcore-worker"
+name = "MeshCore radio worker"
+version = "1.1.0"
+description = "MeshCore messaging and peer-bound streams over a local packet radio."
+target = "esp32s3"
+native_abi = 1
+lifecycle_abi = 1
+minimum_host_api_size = 24
+required_capabilities = ["psram"]
+artifact = "meshcore-worker.job.elf"
+dependencies = [{ id = "messaging-meshcore", version = "1.1.0" }]
